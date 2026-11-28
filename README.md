@@ -2,16 +2,18 @@
 
 # Raghav Rallan
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=900&color=3DDC97&center=true&vCenter=true&width=680&lines=DevOps+Engineer;Site+Reliability+Engineer;Cloud+%26+Platform+Engineer;Full+Stack+Systems+Engineer" alt="DevOps Engineer, Site Reliability Engineer, Cloud and Platform Engineer, Full Stack Systems Engineer" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=900&color=FF6B35&center=true&vCenter=true&width=760&lines=I+Engineer+the+Systems+That+Power+What's+Next.;DevOps+%C2%B7+Cloud+%C2%B7+AI+Infrastructure" alt="I Engineer the Systems That Power What's Next." />
 
-**I build and operate reliable, scalable, and observable cloud systems<br/>powering modern applications and AI platforms.**
+**DevOps, cloud modernization, and LLM infrastructure.**<br/>Multi-cloud platforms, GitOps delivery, and production AI systems.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-raghavrallan.github.io-3DDC97?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117)](https://raghavrallan.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/raghavrallan/)
-[![Email](https://img.shields.io/badge/Email-raghavrallan80@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:raghavrallan80@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-raghavrallan.github.io-FF6B35?style=for-the-badge&logo=vercel&logoColor=white&labelColor=09090B)](https://raghavrallan.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-FF6B35?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090B)](https://www.linkedin.com/in/raghav-rallan-9b5bb524a)
+[![Email](https://img.shields.io/badge/Email-raghavrallan80@gmail.com-171717?style=for-the-badge&logo=gmail&logoColor=FF6B35&labelColor=09090B)](mailto:raghavrallan80@gmail.com)
 
-![Location](https://img.shields.io/badge/Mohali,_Punjab-IST_(UTC+05:30)-8B949E?style=flat-square&labelColor=0D1117)
-![Status](https://img.shields.io/badge/status-open_to_Senior_DevOps_/_SRE_/_Platform_roles-3DDC97?style=flat-square&labelColor=0D1117)
+![Location](https://img.shields.io/badge/Mohali,_Punjab-IST_(UTC+05:30)-A3A3A3?style=flat-square&labelColor=09090B)
+![Status](https://img.shields.io/badge/status-open_to_opportunities-FF6B35?style=flat-square&labelColor=09090B)
+
+`4 yrs` production · `15+` cloud / Kubernetes deliveries · `AWS · Azure · GCP`
 
 </div>
 
@@ -19,13 +21,9 @@
 
 ## About
 
-Four years across **AWS, Azure and GCP** — designing Kubernetes platforms, Terraform-driven
-infrastructure, GitOps delivery pipelines, and the observability that keeps them honest.
-From request ingress to cloud substrate, I own the whole path.
+Four years across **AWS, Azure and GCP** — Kubernetes platforms, Terraform, GitOps delivery, and the observability that keeps them honest. From request ingress to cloud substrate, I own the whole path.
 
-Currently **Associate Consultant, DevOps & Cloud Engineering at Mooglabs**, where I've led 15+
-cloud modernization and Kubernetes engagements. Previously **POD Lead for IaC/R&D at Turing**,
-building multi-cloud infrastructure automation and autonomous engineering agents.
+Currently **Consultant at Seasia Infotech**. Through November 2026 I was **Associate Consultant, DevOps & Cloud Engineering at MoogleLabs**, where I led 15+ cloud modernization and Kubernetes engagements. Before that, **POD Lead for IaC/R&D at Turing**, building multi-cloud infrastructure automation and autonomous engineering agents.
 
 ```yaml
 operating:      AWS · Azure · GCP
@@ -53,20 +51,22 @@ Numbers from delivered work, not estimates.
 
 ---
 
-## Systems
+## Selected work
 
-Production-minded projects — each one built to be operated, not just demoed.
+The same systems as the portfolio, plus the tools I keep in public.
 
 | System | What it is | Stack |
 | :--- | :--- | :--- |
-| **[infralens](https://github.com/raghavrallan/infralens)** | LLM-powered DevSecOps platform. Chat skills plus an autonomous intelligence layer, with every action gated by *action class × blast radius* before it touches infrastructure. | `Python` `FastAPI` `Next.js` `Azure OpenAI` `PostgreSQL` `Redis` |
-| **[sre-copilot](https://github.com/raghavrallan/sre-copilot)** | Multi-tenant observability and incident intelligence platform — root cause analysis across 14 FastAPI microservices. | `Python` `FastAPI` `React` `Kubernetes` `Azure OpenAI` |
-| **[azure-terraform-infrastructure](https://github.com/raghavrallan/azure-terraform-infrastructure)** | Enterprise Azure IaC — layered architecture covering networking, storage, database and backend services, with automated CI/CD. | `Terraform` `HCL` `Azure` `API Management` |
-| **[meetingmind](https://github.com/raghavrallan/meetingmind)** | Meeting intelligence platform — real-time transcription, task extraction and semantic search over meeting history. | `TypeScript` `FastAPI` `pgvector` `Claude` `Celery` |
-| **[api-usage-tracker](https://github.com/raghavrallan/api-usage-tracker)** | Multi-tenant API usage, token and billing tracker for OpenAI, Anthropic and Google. | `TypeScript` `FastAPI` `React` |
-| **[InterviewAce](https://github.com/raghavrallan/InterviewAce)** | Desktop interview assistant with dual audio capture, real-time transcription and answer generation. | `Electron` `React` `Express` `Azure OpenAI` |
-| **[azure-private-endpoint-demo](https://github.com/raghavrallan/azure-private-endpoint-demo)** | Private-endpoint reference architecture — Container Apps, Cosmos DB and Storage with no public exposure. | `Terraform` `Azure` `Python` |
-| **[raghavrallan.github.io](https://github.com/raghavrallan/raghavrallan.github.io)** | My portfolio, built as a live systems dashboard rather than a resume page. | `Next.js` `TypeScript` `Tailwind` |
+| **[DLS](https://raghavrallan.github.io/#projects)** | Device lifecycle platform. Real-time tracking, RSVD workflows, Kafka, and EKS. | `Kubernetes` `Kafka` `WebSockets` `AWS WAF` |
+| **[Amazon IaC RLHF](https://raghavrallan.github.io/#projects)** | Evaluation pipeline for generative AWS architecture constructs. | `AWS CDK` `Terraform` `TypeScript` `RLHF` |
+| **[FTI Construction Analytics](https://raghavrallan.github.io/#projects)** | Material-cost prediction on GCP, with BigQuery and SHAP. | `GCP` `BigQuery` `Cloud Run` `FastAPI` |
+| **[infralens](https://github.com/raghavrallan/infralens)** | LLM-powered DevSecOps platform. Every action is gated by action class and blast radius. | `Python` `FastAPI` `Next.js` `Azure OpenAI` `PostgreSQL` `Redis` |
+| **[sre-copilot](https://github.com/raghavrallan/sre-copilot)** | Multi-tenant observability and incident intelligence across 14 FastAPI services. | `Python` `FastAPI` `React` `Kubernetes` `Azure OpenAI` |
+| **[azure-terraform-infrastructure](https://github.com/raghavrallan/azure-terraform-infrastructure)** | Layered Azure IaC for networking, storage, database, and backend services. | `Terraform` `HCL` `Azure` `API Management` |
+| **[meetingmind](https://github.com/raghavrallan/meetingmind)** | Meeting intelligence: transcription, task extraction, and semantic search. | `TypeScript` `FastAPI` `pgvector` `Claude` `Celery` |
+| **[api-usage-tracker](https://github.com/raghavrallan/api-usage-tracker)** | Multi-tenant API usage, token, and billing tracker. | `TypeScript` `FastAPI` `React` |
+| **[InterviewAce](https://github.com/raghavrallan/InterviewAce)** | Desktop interview assistant with dual audio capture and transcription. | `Electron` `React` `Express` `Azure OpenAI` |
+| **[azure-private-endpoint-demo](https://github.com/raghavrallan/azure-private-endpoint-demo)** | Private-endpoint reference: Container Apps, Cosmos DB, and Storage. | `Terraform` `Azure` `Python` |
 
 ---
 
@@ -88,30 +88,29 @@ Production-minded projects — each one built to be operated, not just demoed.
 
 ## Experience
 
-**Mooglabs** — Associate Consultant, DevOps & Cloud Engineering · *Mar 2023 – Present*
-Led 15+ cloud modernization and Kubernetes platform engagements. Architected AKS/EKS/GKE clusters
-with autoscaling, networking, security and observability. Guided migrations from VM-centric systems
-into cloud-native microservices.
+**Seasia Infotech** — Consultant · *Nov 2026 – Present*
+
+**MoogleLabs** — Associate Consultant, DevOps & Cloud Engineering · *Mar 2023 – Nov 2026*
+Led 15+ cloud modernization and Kubernetes platform engagements. Architected AKS/EKS/GKE clusters with autoscaling, networking, security and observability. Guided migrations from VM-centric systems into cloud-native microservices.
 
 **Turing** — POD Lead, IaC / R&D Engineer · *Jul 2025 – May 2026*
-Designed production-grade IaC across three clouds using Terraform, CDK, CDKTF, Pulumi and
-CloudFormation. Architected end-to-end infrastructure validation pipelines and established IaC
-design standards. Built a RAG + tool-using autonomous coding agent.
+Designed production-grade IaC across three clouds using Terraform, CDK, CDKTF, Pulumi and CloudFormation. Architected end-to-end infrastructure validation pipelines and established IaC design standards. Built a RAG + tool-using autonomous coding agent.
 
 **Seasia Infotech** — Trainee, DevOps & Cloud Engineering · *Sep 2022 – Mar 2023*
-Built foundational Terraform, Docker, Kubernetes and Python automation. Cut build and test time by
-40% and raised deployment success rate from 75% to 92%.
+Built foundational Terraform, Docker, Kubernetes and Python automation. Cut build and test time by 40% and raised deployment success rate from 75% to 92%.
 
 ---
 
 ## How I think about systems
 
-> Reliability is a feature, and it is designed in — not added after an incident.
+> Reliability is not an accident.
+
+It is composed through deterministic infrastructure as code and verification before an incident, not after one.
 
 - **Measure before you optimise.** SLIs and SLOs first; error budgets decide when to ship versus when to stabilise.
-- **Automate the repeatable.** If it's done twice by hand, it belongs in a pipeline.
-- **Design for failure.** Every dependency is assumed to fail; the question is only how gracefully.
-- **Observability is not optional.** A system you cannot see into is a system you are guessing about.
+- **Automate the repeatable.** If it is done twice by hand, it belongs in a pipeline.
+- **Design for failure.** Every dependency is assumed to fail. The question is how the system behaves when it does.
+- **Observability is part of the build.** A system you cannot see into is a system you are guessing about.
 
 ---
 
@@ -119,14 +118,12 @@ Built foundational Terraform, Docker, Kubernetes and Python automation. Cut buil
 
 ### Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=raghavrallan&theme=react-dark&hide_border=true&bg_color=0D1117&color=3DDC97&line=3DDC97&point=FFFFFF&area=true" alt="Contribution activity graph" width="95%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=raghavrallan&theme=react-dark&hide_border=true&bg_color=09090B&color=FF6B35&line=FF6B35&point=FFFFFF&area=true" alt="Contribution activity graph" width="95%" />
 
 ---
 
 **Open to Senior DevOps, SRE and Platform Engineering roles.**
 
-If you're building something that has to stay up, let's talk.
-
-[![Portfolio](https://img.shields.io/badge/See_the_full_portfolio-3DDC97?style=for-the-badge&labelColor=0D1117)](https://raghavrallan.github.io)
+[![Portfolio](https://img.shields.io/badge/Open_the_portfolio-FF6B35?style=for-the-badge&labelColor=09090B)](https://raghavrallan.github.io)
 
 </div>
