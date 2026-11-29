@@ -57,7 +57,6 @@ The same systems as the portfolio, plus the tools I keep in public.
 
 | System | What it is | Stack |
 | :--- | :--- | :--- |
-| **[DLS](https://raghavrallan.github.io/#projects)** | Device lifecycle platform. Real-time tracking, RSVD workflows, Kafka, and EKS. | `Kubernetes` `Kafka` `WebSockets` `AWS WAF` |
 | **[Amazon IaC RLHF](https://raghavrallan.github.io/#projects)** | Evaluation pipeline for generative AWS architecture constructs. | `AWS CDK` `Terraform` `TypeScript` `RLHF` |
 | **[FTI Construction Analytics](https://raghavrallan.github.io/#projects)** | Material-cost prediction on GCP, with BigQuery and SHAP. | `GCP` `BigQuery` `Cloud Run` `FastAPI` |
 | **[infralens](https://github.com/raghavrallan/infralens)** | LLM-powered DevSecOps platform. Every action is gated by action class and blast radius. | `Python` `FastAPI` `Next.js` `Azure OpenAI` `PostgreSQL` `Redis` |
